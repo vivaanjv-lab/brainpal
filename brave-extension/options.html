@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>BrainPal Lite settings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>BrainPal Lite</h1>
+  <p class="sub">Instagram blocker for this browser. Settings save to this browser only.</p>
+
+  <div id="status" class="card"></div>
+  <div id="incog" class="card warn" style="display:none"></div>
+
+  <div class="card">
+    <h2>Main switch</h2>
+    <label class="row"><input type="checkbox" id="alwaysBlock"> <b>Block Instagram at all times</b></label>
+    <p class="hint">On by default: Instagram is blocked all day, every day. Turn it off only if you want Instagram allowed outside study hours or under the daily limit below.</p>
+  </div>
+
+  <div class="card">
+    <h2>Study hours</h2>
+    <label class="row"><input type="checkbox" id="studyEnabled"> Block Instagram during study hours</label>
+    <div class="row" id="days">
+      <label><input type="checkbox" value="1"> Mon</label>
+      <label><input type="checkbox" value="2"> Tue</label>
+      <label><input type="checkbox" value="3"> Wed</label>
+      <label><input type="checkbox" value="4"> Thu</label>
+      <label><input type="checkbox" value="5"> Fri</label>
+      <label><input type="checkbox" value="6"> Sat</label>
+      <label><input type="checkbox" value="0"> Sun</label>
+    </div>
+    <div class="row">
+      <label>From <input type="time" id="start"></label>
+      <label>to <input type="time" id="end"></label>
+    </div>
+    <p class="hint">A window like 22:00 to 02:00 crosses midnight and works as expected.</p>
+  </div>
+
+  <div class="card">
+    <h2>Daily limit</h2>
+    <label class="row">Max Instagram time per day:
+      <input type="number" id="dailyLimitMin" min="0" max="1440" step="5"> minutes
+    </label>
+    <p class="hint">0 means no limit. Counts only the time Instagram is the active tab in the focused window. Resets at midnight.</p>
+  </div>
+
+  <div class="card">
+    <h2>Commitment lock</h2>
+    <div id="lockArea"></div>
+    <p class="hint">While locked, settings on this page are read-only. Unlocking early takes a 24-hour cooldown, so a late-night urge cannot open it. There is no passcode to forget or leak.</p>
+  </div>
+
+  <button id="save">Save settings</button>
+  <span id="savedMsg"></span>
+
+  <div class="card">
+    <h2>Honest limits</h2>
+    <ul class="hint">
+      <li>You can disable or remove this extension, or use another browser or profile. Nothing in a browser can stop that; the lock only adds friction and a 24-hour wait.</li>
+      <li>Private (incognito) windows are blocked only if you allow it: brave://extensions, BrainPal Lite, Details, "Allow in private".</li>
+      <li>If the extension is turned off, you get a reminder saying how long it was off next time the browser starts.</li>
+    </ul>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

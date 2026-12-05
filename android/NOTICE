@@ -1,0 +1,9 @@
+BrainPal Lite is licensed under GPL-3.0-or-later.
+
+Portions (detection approach, fingerprint rules, several UI label/prefix lists, dwell/history counting rules) are adapted from
+AntiDoom, https://github.com/vugn/antidoom, Copyright its authors, GPL-3.0. Reviewed: android/.../ReelDetector.kt and docs/tracking.md.
+Code here is a new Kotlin implementation behind a testable interface, but because it is adapted it is distributed under the same GPL-3.0 terms.
+
+Reviewed for ideas only, no code used: Scrolless (Xeven777, GPL-3.0), Nudge (astraedus, GPL-3.0).
+morluto/rea (MIT) is a TypeScript reverse-engineering tool and is not used. jadx (Apache-2.0) was not run: no Instagram APK is available here.
+Dependencies: none beyond the Android SDK (JUnit 4 for tests, EPL-1.0).

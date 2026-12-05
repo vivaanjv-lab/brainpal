@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "BrainPal Lite - Instagram Blocker",
+  "version": "0.1.1",
+  "description": "Blocks Instagram during your study hours and after your daily limit. Same commitment lock as the BrainPal phone app.",
+  "permissions": ["declarativeNetRequest", "storage", "alarms", "tabs", "notifications"],
+  "host_permissions": ["*://*.instagram.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "BrainPal Lite", "default_icon": "icon128.png" },
+  "icons": { "128": "icon128.png" },
+  "options_page": "options.html",
+  "web_accessible_resources": [
+    { "resources": ["blocked.html"], "matches": ["*://*.instagram.com/*"] }
+  ]
+}
